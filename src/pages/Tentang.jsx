@@ -81,7 +81,7 @@ export default function Tentang() {
           <div>
             <h2 className="font-bold text-gray-800 dark:text-gray-100 text-sm">Kawasan Konservasi Mangrove</h2>
             <p className="text-xs text-gray-600 dark:text-gray-300 mt-0.5 leading-relaxed">
-              Sistem informasi digital kawasan konservasi mangrove di Pantai Mangunharjo, Kelurahan Mangunharjo, Kecamatan Tugu, Kota Semarang.
+              Sistem informasi digital kawasan konservasi mangrove di Kelurahan Mangunharjo, Kecamatan Tugu, Kota Semarang.
             </p>
           </div>
         </div>
