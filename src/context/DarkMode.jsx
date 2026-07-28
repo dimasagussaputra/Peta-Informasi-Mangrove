@@ -6,7 +6,7 @@ export function DarkModeProvider({ children }) {
   const [dark, setDark] = useState(() => {
     const saved = localStorage.getItem("darkMode");
     if (saved !== null) return saved === "true";
-    return window.matchMedia("(prefers-color-scheme: dark)").matches;
+    return false;
   });
 
   useEffect(() => {
