@@ -1,5 +1,6 @@
 Link Deploy
-https://peta-informasi-mangrove.vercel.app
+
+https://sistem-informasi-mangrove.netlify.app/
 
 # React + Vite
 
