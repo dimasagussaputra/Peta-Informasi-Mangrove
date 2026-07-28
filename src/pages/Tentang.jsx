@@ -1,28 +1,23 @@
 import {
-  TreePine, Users, MapPin, QrCode, Smartphone, CheckCircle, Sun, Moon
+  TreePine, Users, BookOpen, Sun, Moon, List
 } from "lucide-react";
 import { useDarkMode } from "../context/DarkMode";
 
 const steps = [
   {
-    icon: MapPin,
-    label: "Lihat Peta Signage",
-    desc: "Temukan peta signage yang terpasang di kawasan konservasi mangrove.",
+    icon: BookOpen,
+    label: "Buka Halaman Informasi",
+    desc: "Buka halaman Informasi & Edukasi untuk memulai.",
   },
   {
-    icon: QrCode,
-    label: "Scan QR Code",
-    desc: "Scan QR Code pada peta untuk melihat detail titik lokasi.",
+    icon: List,
+    label: "Pilih Topik",
+    desc: "Pilih topik yang ingin Anda pelajari dari daftar yang tersedia.",
   },
   {
-    icon: Smartphone,
-    label: "Dapatkan Informasi",
-    desc: "Lihat informasi dan aktivitas tiap titik lokasi.",
-  },
-  {
-    icon: CheckCircle,
-    label: "Nikmati Informasi",
-    desc: "Jelajahi seluruh titik dan nikmati informasi setiap titik lokasi.",
+    icon: BookOpen,
+    label: "Baca Informasi",
+    desc: "Baca informasi lengkap tentang kawasan konservasi mangrove.",
   },
 ];
 
@@ -30,7 +25,7 @@ export default function Tentang() {
   const { dark, toggle } = useDarkMode();
 
   return (
-    <div className="flex flex-col min-h-screen">
+    <div>
       <div className="relative overflow-hidden bg-[url(/images/mangrove_home.png)] bg-cover bg-center before:absolute before:inset-0 before:bg-gradient-to-b before:from-black/60 before:to-black/40">
         <div className="relative z-10 px-5 pt-12 pb-8 text-white">
           <div className="flex items-center justify-between mb-4">
@@ -62,8 +57,8 @@ export default function Tentang() {
             </button>
           </div>
           <h1 className="text-2xl font-bold tracking-tight">Tentang</h1>
-          <p className="text-sm text-emerald-100 mt-1">
-            Informasi aplikasi dan kawasan konservasi mangrove
+          <p className="text-sm text-emerald-100 mt-1 font-medium">
+            Informasi dan Edukasi Kawasan Konservasi Mangrove
           </p>
         </div>
         <div className="absolute bottom-0 left-0 right-0 leading-none pointer-events-none z-10 translate-y-px">
@@ -73,8 +68,8 @@ export default function Tentang() {
         </div>
       </div>
 
-      <div className="flex-1 px-4 mt-2 space-y-3">
-        <div className="bg-white dark:bg-gray-800 rounded-xl shadow-sm border border-gray-300 dark:border-gray-600 p-4 flex items-center gap-3 hover:shadow-md active:shadow-md hover:-translate-y-0.5 active:-translate-y-0.5 active:scale-[0.98] hover:border-emerald-300 active:border-emerald-300 dark:hover:border-emerald-600 dark:active:border-emerald-600 transition-all duration-200 animate-scale-in-delay" style={{ animationDelay: "0ms" }}>
+      <div className="px-4 mt-2 space-y-3 pb-4">
+        <div className="bg-white dark:bg-gray-800 rounded-xl shadow-sm border border-gray-300 dark:border-gray-600 p-4 flex items-center gap-3 hover:shadow-md hover:shadow-emerald-200/50 dark:hover:shadow-emerald-900/50 active:shadow-md hover:-translate-y-0.5 active:-translate-y-0.5 active:scale-[0.98] hover:border-emerald-300 active:border-emerald-300 dark:hover:border-emerald-600 dark:active:border-emerald-600 transition-all duration-200 animate-scale-in-delay" style={{ animationDelay: "0ms" }}>
           <div className="w-10 h-10 bg-gradient-to-br from-emerald-500 to-emerald-600 rounded-lg flex items-center justify-center shrink-0 shadow-sm">
             <TreePine size={18} className="text-white" />
           </div>
@@ -86,7 +81,7 @@ export default function Tentang() {
           </div>
         </div>
 
-        <div className="bg-white dark:bg-gray-800 rounded-xl shadow-sm border border-gray-300 dark:border-gray-600 p-4 hover:shadow-md active:shadow-md hover:-translate-y-0.5 active:-translate-y-0.5 active:scale-[0.98] hover:border-emerald-300 active:border-emerald-300 dark:hover:border-emerald-600 dark:active:border-emerald-600 transition-all duration-200 animate-scale-in-delay" style={{ animationDelay: "100ms" }}>
+        <div className="bg-white dark:bg-gray-800 rounded-xl shadow-sm border border-gray-300 dark:border-gray-600 p-4 hover:shadow-md hover:shadow-emerald-200/50 dark:hover:shadow-emerald-900/50 active:shadow-md hover:-translate-y-0.5 active:-translate-y-0.5 active:scale-[0.98] hover:border-emerald-300 active:border-emerald-300 dark:hover:border-emerald-600 dark:active:border-emerald-600 transition-all duration-200 animate-scale-in-delay" style={{ animationDelay: "100ms" }}>
           <div className="flex items-start gap-3">
             <div className="w-9 h-9 bg-emerald-50 dark:bg-emerald-900/30 rounded-lg flex items-center justify-center shrink-0 mt-0.5">
               <Users size={16} className="text-emerald-600 dark:text-emerald-400" />
@@ -95,20 +90,20 @@ export default function Tentang() {
               <h3 className="font-bold text-gray-800 dark:text-gray-100 text-sm leading-snug">Tentang Kami</h3>
               <h4 className="font-bold text-gray-800 dark:text-gray-100 text-sm">Tim KKN-T Mangkang Circular Coast 75</h4>
               <p className="text-xs text-gray-700 dark:text-gray-300 mt-0.5 leading-relaxed">
-               Mahasiswa Kuliah Kerja Nyata Tematik 75 Batch 3 yang berdedikasi mengembangkan sistem informasi digital berbasis QR Code untuk kawasan konservasi mangrove Kelurahan Mangunharjo, Kecamatan Tugu, Kota Semarang.
+               Mahasiswa Kuliah Kerja Nyata Tematik 75 Batch 3 yang berdedikasi mengembangkan sistem informasi digital untuk kawasan konservasi mangrove Kelurahan Mangunharjo, Kecamatan Tugu, Kota Semarang.
               </p>
             </div>
            </div>
                    </div>
 
-        <div className="bg-white dark:bg-gray-800 rounded-xl shadow-sm border border-gray-300 dark:border-gray-600 p-4 hover:shadow-md active:shadow-md hover:-translate-y-0.5 active:-translate-y-0.5 active:scale-[0.98] hover:border-emerald-300 active:border-emerald-300 dark:hover:border-emerald-600 dark:active:border-emerald-600 transition-all duration-200 animate-scale-in-delay" style={{ animationDelay: "680ms" }}>
+        <div className="bg-white dark:bg-gray-800 rounded-xl shadow-sm border border-gray-300 dark:border-gray-600 p-4 hover:shadow-md hover:shadow-emerald-200/50 dark:hover:shadow-emerald-900/50 active:shadow-md hover:-translate-y-0.5 active:-translate-y-0.5 active:scale-[0.98] hover:border-emerald-300 active:border-emerald-300 dark:hover:border-emerald-600 dark:active:border-emerald-600 transition-all duration-200 animate-scale-in-delay" style={{ animationDelay: "200ms" }}>
           <h3 className="font-bold text-gray-800 dark:text-gray-100 text-sm mb-4 flex items-center gap-2">
-            <Smartphone size={16} className="text-emerald-600 dark:text-emerald-400" />
+            <BookOpen size={16} className="text-emerald-600 dark:text-emerald-400" />
             Cara Menggunakan
           </h3>
           <div className="space-y-0">
             {steps.map((step, i) => (
-              <div key={i} className="flex gap-3 animate-scale-in-delay" style={{ animationDelay: `${320 + i * 80}ms` }}>
+              <div key={i} className="flex gap-3 animate-scale-in-delay" style={{ animationDelay: `${200 + i * 80}ms` }}>
                 <div className="flex flex-col items-center">
                   <div className="w-7 h-7 bg-emerald-600 rounded-full flex items-center justify-center text-white text-xs font-bold shrink-0">
                     {i + 1}
@@ -133,24 +128,24 @@ export default function Tentang() {
           </div>
         </div>
 
-        <div className="bg-white dark:bg-gray-800 rounded-xl shadow-sm border border-gray-300 dark:border-gray-600 p-3 hover:shadow-md hover:shadow-emerald-200/50 dark:hover:shadow-emerald-900/50 active:shadow-md hover:-translate-y-0.5 active:-translate-y-0.5 active:scale-[0.98] hover:border-emerald-300 active:border-emerald-300 dark:hover:border-emerald-600 dark:active:border-emerald-600 transition-all duration-200 cursor-pointer animate-scale-in-delay" style={{ animationDelay: "600ms" }}>
+        <div className="bg-white dark:bg-gray-800 rounded-xl shadow-sm border border-gray-300 dark:border-gray-600 p-3 hover:shadow-md hover:shadow-emerald-200/50 dark:hover:shadow-emerald-900/50 active:shadow-md hover:-translate-y-0.5 active:-translate-y-0.5 active:scale-[0.98] hover:border-emerald-300 active:border-emerald-300 dark:hover:border-emerald-600 dark:active:border-emerald-600 transition-all duration-200 cursor-pointer animate-scale-in-delay" style={{ animationDelay: "300ms" }}>
           <div className="flex justify-center gap-2 text-center">
             <div className="w-1/3 shrink-0 px-0.5">
-              <p className="font-semibold text-gray-800 dark:text-gray-100 text-xs leading-tight whitespace-nowrap">Resgia Naibaho</p>
+              <p className="font-semibold text-gray-800 dark:text-gray-100 text-[11px] leading-tight whitespace-nowrap">Resgia Naibaho</p>
               <p className="text-[10px] text-gray-600 dark:text-gray-300 leading-tight whitespace-nowrap">Keperawatan / FK</p>
             </div>
             <div className="w-1/3 shrink-0 px-0.5">
-              <p className="font-semibold text-gray-800 dark:text-gray-100 text-xs leading-tight whitespace-nowrap">Dimas Agus Saputra</p>
+              <p className="font-semibold text-gray-800 dark:text-gray-100 text-[11px] leading-tight whitespace-nowrap">Dimas Agus Saputra</p>
               <p className="text-[10px] text-gray-600 dark:text-gray-300 leading-tight whitespace-nowrap">Teknik Komputer / FT</p>
             </div>
             <div className="w-1/3 shrink-0 px-0.5">
-              <p className="font-semibold text-gray-800 dark:text-gray-100 text-xs leading-tight whitespace-nowrap">Halid Mohammad</p>
+              <p className="font-semibold text-gray-800 dark:text-gray-100 text-[11px] leading-tight whitespace-nowrap">Halid Mohammad</p>
               <p className="text-[10px] text-gray-600 dark:text-gray-300 leading-tight whitespace-nowrap">Manajemen / FEB</p>
             </div>
           </div>
         </div>
 
-        <p className="text-[10px] text-gray-600 dark:text-gray-400 text-center pb-3 animate-scale-in-delay" style={{ animationDelay: "680ms" }}>
+        <p className="text-[10px] text-gray-600 dark:text-gray-400 text-center pb-3 animate-scale-in-delay" style={{ animationDelay: "400ms" }}>
           &copy; 2026 KKN-T 75 Batch 3. All rights reserved.
         </p>
       </div>

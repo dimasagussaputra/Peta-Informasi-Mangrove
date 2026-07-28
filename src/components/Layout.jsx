@@ -12,7 +12,7 @@ export default function Layout() {
 
   return (
     <div className="max-w-md mx-auto h-dvh bg-white dark:bg-gray-950 shadow-lg relative flex flex-col overflow-hidden">
-      <div ref={scrollRef} className="flex-1 overflow-y-auto overflow-x-hidden">
+      <div ref={scrollRef} className="flex-1 overflow-y-auto overflow-x-hidden min-h-0">
         <div className="animate-fade-in">
           <Outlet />
         </div>
